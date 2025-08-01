@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ملاكي - لعبة المطاردة الرومانسية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameContainer">
+        <div id="startScreen" class="screen">
+            <h1>ملاكي</h1>
+            <p>لعبة المطاردة الرومانسية</p>
+            <div class="character-selection">
+                <button id="selectMilo" class="character-btn">
+                    <div class="character milo"></div>
+                    <span>เลือก ميلو (المطارد)</span>
+                </button>
+                <button id="selectMawima" class="character-btn">
+                    <div class="character mawima"></div>
+                    <span>เลือก مويمة (الهارب)</span>
+                </button>
+            </div>
+            <div class="instructions">
+                <p>استخدم مفاتيح الأسهم للتحرك</p>
+                <p>اضغط على المسافة للقفز</p>
+            </div>
+        </div>
+        
+        <div id="gameScreen" class="screen hidden">
+            <div id="gameArea">
+                <div id="milo" class="character"></div>
+                <div id="mawima" class="character"></div>
+            </div>
+            <div id="score">النقاط: <span id="scoreValue">0</span></div>
+        </div>
+        
+        <div id="endScreen" class="screen hidden">
+            <h2 id="resultMessage"></h2>
+            <button id="restartButton">اللعب مرة أخرى</button>
+        </div>
+    </div>
+    
+    <audio id="backgroundMusic" loop>
+        <source src="romantic.mp3" type="audio/mpeg">
+    </audio>
+    
+    <script src="script.js"></script>
+</body>
+</html>
